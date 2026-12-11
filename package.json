@@ -4,8 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node app/server.mjs",
-    "build": "node scripts/build-vercel.mjs"
+    "start": "node app/server.mjs"
   },
   "engines": {
     "node": ">=20"
