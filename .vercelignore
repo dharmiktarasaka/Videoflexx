@@ -3,7 +3,6 @@ brag-output/
 examples/
 docs/
 skills/
-scripts/
 .agents/
 .claude/
 .claude-plugin/
