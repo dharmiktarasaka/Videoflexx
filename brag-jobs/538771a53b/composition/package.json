@@ -1,0 +1,9 @@
+{
+  "name": "brag-composition",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "hyperframes check",
+    "render": "hyperframes render --output ../brag.mp4"
+  }
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Brag Composition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;900&family=Geist+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --font-display: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        --font-mono: "Geist Mono", ui-monospace, "Cascadia Mono", "Consolas", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      .scene { position: absolute; inset: 0; width: 1920px; height: 1080px; opacity: 0; visibility: hidden; }
+      .scene-glow {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 80% 15%, rgba(255,255,255,0.12), transparent 55%);
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1920" data-height="1080">
+      <audio id="bgm" data-start="0" data-duration="20" data-track-index="1" data-volume="0.32" data-fade-out="1.5" src="assets/music/happy-beats-business-moves-vol-11-by-ende-dot-app.mp3"></audio>
+      <audio id="sfx-hook" data-start="0.3" data-track-index="2" data-volume="0.7" src="assets/sfx/impact/impactSoft_medium_001.ogg"></audio>
+      <audio id="sfx-cmd" data-start="3.8" data-track-index="2" data-volume="0.65" src="assets/sfx/interface/click_003.ogg"></audio>
+      <audio id="sfx-c1" data-start="8.4" data-track-index="2" data-volume="0.6" src="assets/sfx/casino/card-slide-1.ogg"></audio>
+      <audio id="sfx-outro" data-start="16.02" data-track-index="2" data-volume="0.75" src="assets/sfx/impact/impactBell_heavy_000.ogg"></audio>
+
+      <section id="scene-1" class="scene clip" data-start="0" data-duration="3.5" data-track-index="0" style="background:#f8fafc;">
+        <div class="scene-glow"></div>
+        
+        <div id="s1-brand" class="el" style="position:absolute;left:120px;top:56px;font-size:30px;color:#141418;font-weight:700;line-height:1.18;font-family:var(--font-mono)">Leadsflar</div>
+        <div id="s1-pill" class="el" style="position:absolute;left:1480px;top:48px;font-size:24px;color:#f8fafc;font-weight:600;line-height:1.18;font-family:var(--font-mono);background:#141418;padding:14px 28px;border-radius:999px;display:inline-block">lead-clarify-blond.vercel.app</div>
+        <div id="s1-headline" class="el" style="position:absolute;left:122px;top:300px;font-size:120px;color:#141418;font-weight:900;line-height:1.18;font-family:var(--font-display);max-width:1680px">Leadsflar2</div>
+        <div id="s1-sub" class="el" style="position:absolute;left:120px;top:620px;font-size:40px;color:#141418;font-weight:500;line-height:1.18;font-family:var(--font-display);max-width:1680px">Built to ship faster on lead-clarify-blond.vercel.app.</div>
+      </section>
+      <section id="scene-2" class="scene clip" data-start="3.5" data-duration="4.5" data-track-index="0" style="background:#141417;">
+        <div class="scene-glow"></div>
+        <div class="card-box" style="position:absolute;left:120px;top:280px;width:1680px;height:360px;background:#1f1f24;border:2px solid rgba(255,255,255,0.09);border-radius:24px;box-shadow:0 24px 64px rgba(0,0,0,0.35);"></div>
+        <div id="s2-url" class="el" style="position:absolute;left:164px;top:350px;font-size:44px;color:#f1f5f9;font-weight:700;line-height:1.18;font-family:var(--font-mono);max-width:1592px">https://lead-clarify-blond.vercel.app/</div>
+        <div id="s2-claim" class="el" style="position:absolute;left:164px;top:455px;font-size:40px;color:#dede2b;font-weight:600;line-height:1.18;font-family:var(--font-display);max-width:1592px">Built to ship faster on lead-clarify-blond.vercel.app.</div>
+      </section>
+      <section id="scene-3" class="scene clip" data-start="8" data-duration="8" data-track-index="0" style="background:#141417;">
+        <div class="scene-glow"></div>
+        <div class="card-box" style="position:absolute;left:120px;top:330px;width:536px;height:460px;background:#1f1f24;border:2px solid rgba(255,255,255,0.09);border-radius:24px;box-shadow:0 24px 64px rgba(0,0,0,0.35);"></div>
+        <div class="card-box" style="position:absolute;left:690px;top:330px;width:536px;height:460px;background:#1f1f24;border:2px solid rgba(255,255,255,0.09);border-radius:24px;box-shadow:0 24px 64px rgba(0,0,0,0.35);"></div>
+        <div class="card-box" style="position:absolute;left:1260px;top:330px;width:536px;height:460px;background:#1f1f24;border:2px solid rgba(255,255,255,0.09);border-radius:24px;box-shadow:0 24px 64px rgba(0,0,0,0.35);"></div>
+        <div id="s3-eyebrow" class="el" style="position:absolute;left:120px;top:115px;font-size:26px;color:#f1f5f9;font-weight:600;line-height:1.18;font-family:var(--font-mono)">lead-clarify-blond.vercel.app · highlights</div>
+        <div id="s3-heading" class="el" style="position:absolute;left:120px;top:170px;font-size:68px;color:#fafaf9;font-weight:800;line-height:1.18;font-family:var(--font-display);max-width:1680px">What Leadsflar brings.2</div>
+        <div id="s3-c1-title" class="el" style="position:absolute;left:152px;top:368px;font-size:34px;color:#fafaf9;font-weight:800;line-height:1.18;font-family:var(--font-display);max-width:472px">01 · Fast Setup</div>
+        <div id="s3-c1-desc" class="el" style="position:absolute;left:152px;top:465px;font-size:28px;color:#b4b4be;font-weight:400;line-height:1.18;font-family:var(--font-display);max-width:472px">Explore Leadsflar at lead-clarify-blond.vercel.app.</div>
+        <div id="s3-c2-title" class="el" style="position:absolute;left:722px;top:368px;font-size:34px;color:#fafaf9;font-weight:800;line-height:1.18;font-family:var(--font-display);max-width:472px">02 · Built-In Flow</div>
+        <div id="s3-c2-desc" class="el" style="position:absolute;left:722px;top:465px;font-size:28px;color:#b4b4be;font-weight:400;line-height:1.18;font-family:var(--font-display);max-width:472px">Explore Leadsflar at lead-clarify-blond.vercel.app.</div>
+        <div id="s3-c3-title" class="el" style="position:absolute;left:1292px;top:368px;font-size:34px;color:#fafaf9;font-weight:800;line-height:1.18;font-family:var(--font-display);max-width:472px">03 · Ready to Ship</div>
+        <div id="s3-c3-desc" class="el" style="position:absolute;left:1292px;top:465px;font-size:28px;color:#b4b4be;font-weight:400;line-height:1.18;font-family:var(--font-display);max-width:472px">Explore Leadsflar at lead-clarify-blond.vercel.app.</div>
+      </section>
+      <section id="scene-4" class="scene clip" data-start="16" data-duration="4" data-track-index="0" style="background:#f8fafc;">
+        <div class="scene-glow"></div>
+        
+        <div id="s4-mark" class="el" style="position:absolute;left:123px;top:270px;font-size:116px;color:#141418;font-weight:900;line-height:1.18;font-family:var(--font-display);max-width:1680px">Leadsflar</div>
+        <div id="s4-line" class="el" style="position:absolute;left:120px;top:460px;font-size:44px;color:#141418;font-weight:600;line-height:1.18;font-family:var(--font-display);max-width:1680px">Leadsflar</div>
+        <div id="s4-cta" class="el" style="position:absolute;left:120px;top:620px;font-size:32px;color:#f8fafc;font-weight:600;line-height:1.18;font-family:var(--font-mono);background:#141418;padding:14px 28px;border-radius:999px;display:inline-block">lead-clarify-blond.vercel.app</div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#scene-1", { autoAlpha: 1 }, 0);
+      tl.fromTo("#s1-brand", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.08);
+      tl.fromTo("#s1-pill", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.22);
+      tl.fromTo("#s1-headline", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.36);
+      tl.fromTo("#s1-sub", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.5);
+      tl.set("#scene-1", { autoAlpha: 0 }, 3.5);
+
+      tl.set("#scene-2", { autoAlpha: 1 }, 3.5);
+      tl.fromTo("#s2-url", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 3.58);
+      tl.fromTo("#s2-claim", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 3.72);
+      tl.set("#scene-2", { autoAlpha: 0 }, 8);
+
+      tl.set("#scene-3", { autoAlpha: 1 }, 8);
+      tl.fromTo("#s3-eyebrow", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.08);
+      tl.fromTo("#s3-heading", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.22);
+      tl.fromTo("#s3-c1-title", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.36);
+      tl.fromTo("#s3-c1-desc", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.5);
+      tl.fromTo("#s3-c2-title", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.64);
+      tl.fromTo("#s3-c2-desc", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.78);
+      tl.fromTo("#s3-c3-title", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.92);
+      tl.fromTo("#s3-c3-desc", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 9.06);
+      tl.set("#scene-3", { autoAlpha: 0 }, 16);
+
+      tl.set("#scene-4", { autoAlpha: 1 }, 16);
+      tl.fromTo("#s4-mark", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 16.08);
+      tl.fromTo("#s4-line", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 16.22);
+      tl.fromTo("#s4-cta", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 16.36);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

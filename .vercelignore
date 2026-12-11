@@ -1,0 +1,7 @@
+brag-jobs/
+brag-output/
+examples/
+docs/examples/
+.agents/
+.claude/
+.opencode/

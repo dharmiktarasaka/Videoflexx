@@ -1,0 +1,268 @@
+{
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920,
+  "tone": "app-store",
+  "musicFile": "happy-beats-business-moves-vol-1-by-ende-dot-app.mp3",
+  "palette": {
+    "heroBg": "#abb8c3",
+    "heroInk": "#141418",
+    "accent": "#f78da7",
+    "darkBg": "#141417",
+    "darkElev": "#1f1f24",
+    "darkInk": "#fafaf9",
+    "darkSoft": "#b4b4be"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1 · Hook",
+      "start": 0,
+      "duration": 3.5,
+      "bgColor": "#abb8c3",
+      "elements": [
+        {
+          "id": "s1-brand",
+          "label": "Brand Name",
+          "text": "Visibility Engineering™ for Google, ",
+          "x": 72,
+          "y": 56,
+          "fontSize": 30,
+          "color": "#141418",
+          "fontWeight": 700,
+          "mono": true
+        },
+        {
+          "id": "s1-pill",
+          "label": "Domain Pill",
+          "text": "tarasaka.com",
+          "x": 764,
+          "y": 49,
+          "fontSize": 24,
+          "color": "#abb8c3",
+          "bgColor": "#141418",
+          "pill": true,
+          "mono": true
+        },
+        {
+          "id": "s1-headline",
+          "label": "Hook Headline",
+          "text": "Get Found. Get Trusted. Get Chosen. xxxxn",
+          "x": 72,
+          "y": 480,
+          "fontSize": 96,
+          "color": "#141418",
+          "fontWeight": 900,
+          "maxWidth": 936
+        },
+        {
+          "id": "s1-sub",
+          "label": "Subheadline",
+          "text": "Tarasaka Digital Solutions is a Local SEO Agency helping businesses improve Google Search, Google Maps, Google Business Profile, A",
+          "x": 72,
+          "y": 880,
+          "fontSize": 36,
+          "color": "#141418",
+          "fontWeight": 500,
+          "maxWidth": 936
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene 2 · Website Card",
+      "start": 3.5,
+      "duration": 4.5,
+      "bgColor": "#141417",
+      "elements": [
+        {
+          "id": "s2-url",
+          "label": "Website URL",
+          "text": "https://tarasaka.com/",
+          "x": 116,
+          "y": 660,
+          "fontSize": 34,
+          "color": "#f78da7",
+          "fontWeight": 700,
+          "mono": true,
+          "maxWidth": 848,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 936,
+          "boxHeight": 440,
+          "boxX": 72,
+          "boxY": 580
+        },
+        {
+          "id": "s2-claim",
+          "label": "Value Claim",
+          "text": "Tarasaka Digital Solutions is a Local SEO Agency helping businesses improve Google Search, Google Maps, Google Business Profile, A",
+          "x": 116,
+          "y": 780,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 600,
+          "maxWidth": 848
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene 3 · Highlights",
+      "start": 8,
+      "duration": 8,
+      "bgColor": "#141417",
+      "elements": [
+        {
+          "id": "s3-eyebrow",
+          "label": "Eyebrow",
+          "text": "tarasaka.com · highlights",
+          "x": 72,
+          "y": 170,
+          "fontSize": 26,
+          "color": "#f78da7",
+          "fontWeight": 600,
+          "mono": true
+        },
+        {
+          "id": "s3-heading",
+          "label": "Section Heading",
+          "text": "What Visibility Engineering™ for Google,  brings.",
+          "x": 72,
+          "y": 230,
+          "fontSize": 54,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 936
+        },
+        {
+          "id": "s3-c1-title",
+          "label": "Card 1 Title",
+          "text": "01 · Ai Visibility Dashboard",
+          "x": 104,
+          "y": 448,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 872,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 936,
+          "boxHeight": 380,
+          "boxX": 72,
+          "boxY": 410
+        },
+        {
+          "id": "s3-c1-desc",
+          "label": "Card 1 Desc",
+          "text": "We now offer Free AI Visibility Audits. Find out if ChatGPT, Perplexity & Google AI can find yo",
+          "x": 104,
+          "y": 545,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 872
+        },
+        {
+          "id": "s3-c2-title",
+          "label": "Card 2 Title",
+          "text": "02 · Google Search",
+          "x": 104,
+          "y": 888,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 872,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 936,
+          "boxHeight": 380,
+          "boxX": 72,
+          "boxY": 850
+        },
+        {
+          "id": "s3-c2-desc",
+          "label": "Card 2 Desc",
+          "text": "Visibility Active Google Search Improving Organic Discoverability",
+          "x": 104,
+          "y": 985,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 872
+        },
+        {
+          "id": "s3-c3-title",
+          "label": "Card 3 Title",
+          "text": "03 · Active",
+          "x": 104,
+          "y": 1328,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 872,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 936,
+          "boxHeight": 380,
+          "boxX": 72,
+          "boxY": 1290
+        },
+        {
+          "id": "s3-c3-desc",
+          "label": "Card 3 Desc",
+          "text": "Google Business Profile Strengthening Local Presence",
+          "x": 104,
+          "y": 1425,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 872
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene 4 · Outro",
+      "start": 16,
+      "duration": 4,
+      "bgColor": "#abb8c3",
+      "elements": [
+        {
+          "id": "s4-mark",
+          "label": "Outro Brand",
+          "text": "Visibility Engineering™ for Google, ",
+          "x": 72,
+          "y": 540,
+          "fontSize": 84,
+          "color": "#141418",
+          "fontWeight": 900,
+          "maxWidth": 936
+        },
+        {
+          "id": "s4-line",
+          "label": "Outro Tagline",
+          "text": "Get Found. Get Trusted. Get Chosen.",
+          "x": 72,
+          "y": 740,
+          "fontSize": 36,
+          "color": "#141418",
+          "fontWeight": 600,
+          "maxWidth": 936
+        },
+        {
+          "id": "s4-cta",
+          "label": "CTA Domain",
+          "text": "tarasaka.com",
+          "x": 72,
+          "y": 920,
+          "fontSize": 32,
+          "color": "#abb8c3",
+          "bgColor": "#141418",
+          "pill": true,
+          "mono": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "format": "landscape",
+  "width": 1920,
+  "height": 1080,
+  "tone": "chaotic",
+  "musicFile": "happy-beats-business-moves-vol-11-by-ende-dot-app.mp3",
+  "palette": {
+    "heroBg": "#f8fafc",
+    "heroInk": "#141418",
+    "accent": "#f1f5f9",
+    "darkBg": "#141417",
+    "darkElev": "#1f1f24",
+    "darkInk": "#fafaf9",
+    "darkSoft": "#b4b4be"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1 · Hook",
+      "start": 0,
+      "duration": 3.5,
+      "bgColor": "#f8fafc",
+      "elements": [
+        {
+          "id": "s1-brand",
+          "label": "Brand Name",
+          "text": "Leadsflar",
+          "x": 120,
+          "y": 56,
+          "fontSize": 30,
+          "color": "#141418",
+          "fontWeight": 700,
+          "mono": true
+        },
+        {
+          "id": "s1-pill",
+          "label": "Domain Pill",
+          "text": "lead-clarify-blond.vercel.app",
+          "x": 1480,
+          "y": 48,
+          "fontSize": 24,
+          "color": "#f8fafc",
+          "bgColor": "#141418",
+          "pill": true,
+          "mono": true
+        },
+        {
+          "id": "s1-headline",
+          "label": "Hook Headline",
+          "text": "Leadsflar2",
+          "x": 122,
+          "y": 300,
+          "fontSize": 120,
+          "color": "#141418",
+          "fontWeight": 900,
+          "maxWidth": 1680
+        },
+        {
+          "id": "s1-sub",
+          "label": "Subheadline",
+          "text": "Built to ship faster on lead-clarify-blond.vercel.app.",
+          "x": 120,
+          "y": 620,
+          "fontSize": 40,
+          "color": "#141418",
+          "fontWeight": 500,
+          "maxWidth": 1680
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene 2 · Website Card",
+      "start": 3.5,
+      "duration": 4.5,
+      "bgColor": "#141417",
+      "elements": [
+        {
+          "id": "s2-url",
+          "label": "Website URL",
+          "text": "https://lead-clarify-blond.vercel.app/",
+          "x": 164,
+          "y": 350,
+          "fontSize": 44,
+          "color": "#f1f5f9",
+          "fontWeight": 700,
+          "mono": true,
+          "maxWidth": 1592,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 1680,
+          "boxHeight": 360,
+          "boxX": 120,
+          "boxY": 280
+        },
+        {
+          "id": "s2-claim",
+          "label": "Value Claim",
+          "text": "Built to ship faster on lead-clarify-blond.vercel.app.",
+          "x": 164,
+          "y": 455,
+          "fontSize": 40,
+          "color": "#dede2b",
+          "fontWeight": 600,
+          "maxWidth": 1592
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene 3 · Highlights",
+      "start": 8,
+      "duration": 8,
+      "bgColor": "#141417",
+      "elements": [
+        {
+          "id": "s3-eyebrow",
+          "label": "Eyebrow",
+          "text": "lead-clarify-blond.vercel.app · highlights",
+          "x": 120,
+          "y": 115,
+          "fontSize": 26,
+          "color": "#f1f5f9",
+          "fontWeight": 600,
+          "mono": true
+        },
+        {
+          "id": "s3-heading",
+          "label": "Section Heading",
+          "text": "What Leadsflar brings.2",
+          "x": 120,
+          "y": 170,
+          "fontSize": 68,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 1680
+        },
+        {
+          "id": "s3-c1-title",
+          "label": "Card 1 Title",
+          "text": "01 · Fast Setup",
+          "x": 152,
+          "y": 368,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 472,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 536,
+          "boxHeight": 460,
+          "boxX": 120,
+          "boxY": 330
+        },
+        {
+          "id": "s3-c1-desc",
+          "label": "Card 1 Desc",
+          "text": "Explore Leadsflar at lead-clarify-blond.vercel.app.",
+          "x": 152,
+          "y": 465,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 472
+        },
+        {
+          "id": "s3-c2-title",
+          "label": "Card 2 Title",
+          "text": "02 · Built-In Flow",
+          "x": 722,
+          "y": 368,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 472,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 536,
+          "boxHeight": 460,
+          "boxX": 690,
+          "boxY": 330
+        },
+        {
+          "id": "s3-c2-desc",
+          "label": "Card 2 Desc",
+          "text": "Explore Leadsflar at lead-clarify-blond.vercel.app.",
+          "x": 722,
+          "y": 465,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 472
+        },
+        {
+          "id": "s3-c3-title",
+          "label": "Card 3 Title",
+          "text": "03 · Ready to Ship",
+          "x": 1292,
+          "y": 368,
+          "fontSize": 34,
+          "color": "#fafaf9",
+          "fontWeight": 800,
+          "maxWidth": 472,
+          "box": true,
+          "boxBg": "#1f1f24",
+          "boxWidth": 536,
+          "boxHeight": 460,
+          "boxX": 1260,
+          "boxY": 330
+        },
+        {
+          "id": "s3-c3-desc",
+          "label": "Card 3 Desc",
+          "text": "Explore Leadsflar at lead-clarify-blond.vercel.app.",
+          "x": 1292,
+          "y": 465,
+          "fontSize": 28,
+          "color": "#b4b4be",
+          "fontWeight": 400,
+          "maxWidth": 472
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene 4 · Outro",
+      "start": 16,
+      "duration": 4,
+      "bgColor": "#f8fafc",
+      "elements": [
+        {
+          "id": "s4-mark",
+          "label": "Outro Brand",
+          "text": "Leadsflar",
+          "x": 123,
+          "y": 270,
+          "fontSize": 116,
+          "color": "#141418",
+          "fontWeight": 900,
+          "maxWidth": 1680
+        },
+        {
+          "id": "s4-line",
+          "label": "Outro Tagline",
+          "text": "Leadsflar",
+          "x": 120,
+          "y": 460,
+          "fontSize": 44,
+          "color": "#141418",
+          "fontWeight": 600,
+          "maxWidth": 1680
+        },
+        {
+          "id": "s4-cta",
+          "label": "CTA Domain",
+          "text": "lead-clarify-blond.vercel.app",
+          "x": 120,
+          "y": 620,
+          "fontSize": 32,
+          "color": "#f8fafc",
+          "bgColor": "#141418",
+          "pill": true,
+          "mono": true
+        }
+      ]
+    }
+  ]
+}
