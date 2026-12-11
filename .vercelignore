@@ -1,7 +1,12 @@
 brag-jobs/
 brag-output/
 examples/
-docs/examples/
+docs/
+skills/
+scripts/
 .agents/
 .claude/
+.claude-plugin/
+.codex-plugin/
 .opencode/
+.github/
