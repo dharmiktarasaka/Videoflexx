@@ -24,3 +24,5 @@ skills-lock.json
 
 .codesk
 .fireside/
+node_modules/
+dist/

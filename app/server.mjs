@@ -6,7 +6,9 @@ import { analyzeWebsite } from "./analyzer.mjs";
 import { buildComposition, buildCompositionFromState, renderJobVideo, MUSIC_TRACKS } from "./composer.mjs";
 
 const PORT = 4173;
-const PUBLIC_DIR = path.resolve("public");
+const PUBLIC_DIR = fs.existsSync(path.resolve("dist", "index.html"))
+  ? path.resolve("dist")
+  : path.resolve("public");
 const JOBS_DIR = path.resolve("brag-jobs");
 fs.mkdirSync(JOBS_DIR, { recursive: true });
 
